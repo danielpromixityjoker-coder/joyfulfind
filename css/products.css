@@ -1,0 +1,42 @@
+h1{
+color: aquamarine;
+    text-align: center;
+font: size 40px; ;
+background-color: black;
+line-height: 100px;
+text-shadow: 0 0 100px;
+font-weight: bolder;
+
+}
+h1:hover{
+    background-color: aqua;
+color: black
+}
+p{
+    font-style: italic;
+}
+img{
+   width: 290px; 
+height: 200px;
+border-radius: 10px;
+
+}
+a{
+    background-color: brown;
+margin-right: 90px;
+padding: 10px;
+text-decoration: none;
+border-radius: 20px
+}
+a:hover{
+    background-color: rgb(151, 226, 174);
+    color: rgb(2, 39, 39);
+}
+
+
+
+
+
+
+
+

@@ -1,0 +1,21 @@
+h2{
+    color: brown;
+}
+
+img{
+    border-radius: 100px;
+align-items: center;
+display: block;
+margin: auto;
+
+}
+hr{
+    color: aqua;
+}
+body{
+    padding: 100px;
+    background-color: rgb(255, 217, 217);
+}
+
+
+

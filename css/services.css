@@ -1,0 +1,46 @@
+h1{
+    text-align: center;
+color: brown;
+font-size: 40px;
+
+}
+#heading1{
+    text-decoration: underline;
+color: brown;
+
+}
+.paragraph{
+font-weight: 800;
+font-style: italic;
+}
+
+#membership{
+    background-color: rgb(119, 191, 219);
+    margin: 70px;
+    padding: 40px;
+    border-radius: 14px;
+    color: azure;
+}
+#membership h3 {
+    color: rgb(83, 98, 236);
+text-align: center;
+block-size: 20px;
+font-weight: 500;
+
+}
+#membership:hover{
+    background-color: blue
+
+}
+#VIP{
+    display:flex ;
+    margin: 40px;
+}
+
+#main{
+    display: flex;
+}
+
+
+
+
